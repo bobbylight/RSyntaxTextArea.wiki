@@ -1,12 +1,10 @@
-# RSyntaxTextArea Design Overview
-   
 This document covers the general structure of RSyntaxTextArea.  While it
 tries to be very thorough, you should probably have a basic understanding of
 the Swing text package.  For a high level overview of that topic, visit
 <a href="http://docs.oracle.com/javase/tutorial/uiswing/components/generaltext.html">
 Using Text Components</a> and its sub-articles.
    
-## RTextArea - The Foundation
+### RTextArea - The Foundation
 
 RSyntaxTextArea is actually built on [RTextArea](http://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rtextarea/RTextArea.html).
 RTextArea is a simple subclass of the standard JTextArea that adds many features
@@ -20,7 +18,7 @@ It does not know anything about syntax highlighting or features that are
 specific to code editors.  Its code can be found in the org.fife.ui.rtextarea
 package.
    
-## RSyntaxTextArea - The Main Class!
+### RSyntaxTextArea - The Main Class!
 
 [RSyntaxTextArea](http://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/RSyntaxTextArea.html)
 is of course the main class of the library.  Most consumers
@@ -31,7 +29,7 @@ that adds properties for syntax highlighting-specific features - color
 schemes, braecket matching, code folding, etc.  Most of he dirty work is
 actually done in other classes.
 
-## User Input
+### User Input
 
 Key strokes are mapped to Actions to handle user input.  The mappings
 themselves are defined in RSyntaxTextAreaDefaultInputMap, and its parent
@@ -45,7 +43,7 @@ and its parent class
 [RTextAreaEditorKit](http://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rtextarea/RTextAreaEditorKit.html).
 </p>
 
-## The Document Model
+### The Document Model
 
 As RsyntaxTextArea is a standard Swing text component implementation, its
 model is stored in a Document.  The
@@ -53,7 +51,7 @@ model is stored in a Document.  The
 class extends PlainDocument and adds the smarts required to parse and syntax highlight
 code for arbitrary programming languages.
 
-## Syntax Highlighting
+### Syntax Highlighting
 
 Syntax highlighting is done by implementations of the
 [TokenMaker](http://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/TokenMaker.html)
@@ -67,7 +65,7 @@ new language "by hand."  For a discussion of adding syntax highlighting
 support for a new language, see
 [Adding Custom Synax Highlighting](CustomSyntaxHighlighting.html).
 
-## Code Folding
+### Code Folding
 
 Code folding is done by implementations of the
 [FoldParser](http://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/folding/FoldParser.html)
