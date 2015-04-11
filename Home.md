@@ -4,6 +4,7 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
 
 * [Hello, RSyntaxTextArea](wiki/Hello, RSyntaxTextArea) example
 * Developer Documentation
+    * [Design Overview](wiki/Design Overview)
     * [Adding Syntax Highlighting for a new Language](wiki/Adding Syntax Highlighting for a new Language)
     * [Adding Code Folding for a new Language](wiki/Adding Code Folding for a new Language)
     * Adding a parser for syntax checking (squiggle-underlining errors)
