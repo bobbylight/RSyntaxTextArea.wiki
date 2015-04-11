@@ -5,6 +5,7 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
 * Examples
     * A simple [Hello World](wiki/Example: Hello, RSyntaxTextArea) example
     * Configuring the [popup menu](wiki/Example: Configuring the popup menu)
+    * Implementing [find and replace](wiki/Example: Using Find and Replace)
     * Using [code templates](wiki/Example: Code Templates)
 * Developer Documentation
     * [Design Overview](wiki/Design Overview)
