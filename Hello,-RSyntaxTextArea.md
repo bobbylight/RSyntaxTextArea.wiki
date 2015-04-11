@@ -7,6 +7,12 @@ import javax.swing.*;
 import org.fife.ui.rtextarea.*;
 import org.fife.ui.rsyntaxtextarea.*;
 
+/**
+ * A simple example showing how to use RSyntaxTextArea to add Java syntax
+ * highlighting to a Swing application.<p>
+ * 
+ * This example uses RSyntaxTextArea 2.5.6.
+ */
 public class TextEditorDemo extends JFrame {
 
    public TextEditorDemo() {
@@ -38,3 +44,11 @@ public class TextEditorDemo extends JFrame {
 
 }
 ```
+
+Most of it is just Swing boilerplate.
+
+An `RSyntaxTextArea` is the main text editor class. It extends `JTextArea`, so it has all the standard methods you'd expect from a Swing text component, plus more specific to handling syntax highlighting.
+
+An `RTextScrollPane` is an extension of `JScrollPane` that supports line numbers, code folding, and other niceities. You can use a standard `JScrollPane` if you want, but when editing source code, it is often nice to have at least line numbering enabled.
+
+`RSyntaxTextArea` knows about over 40 programming languages. To make the example highlight another language, simply change `SyntaxConstants.SYNTAX_STYLE_JAVA` to one of the other values defined in the `SyntaxConstants` class.
