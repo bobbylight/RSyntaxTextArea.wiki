@@ -3,7 +3,8 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
 #### Contents
 
 * Examples
-    * [Hello, RSyntaxTextArea](wiki/Hello, RSyntaxTextArea) example
+    * A simple [Hello World](wiki/Hello, RSyntaxTextArea) example
+    * Using [code templates](wiki/examples/Code Templates)
 * Developer Documentation
     * [Design Overview](wiki/Design Overview)
     * [Adding Syntax Highlighting for a new Language](wiki/Adding Syntax Highlighting for a new Language)
