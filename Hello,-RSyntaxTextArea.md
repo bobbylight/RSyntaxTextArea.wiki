@@ -1,4 +1,4 @@
-# Example Usage
+### Example Usage
 
 RSyntaxTextArea is simply a subclass of JTextComponent, so it can be dropped into any Swing application with ease.
 
