@@ -16,7 +16,7 @@ Each of these methods takes two parameters: The `RSyntaxTextArea` instance to se
 
 *Note:* For Find and Replace dialogs or tool bars, consider using the [RSTAUI project](https://github.com/bobbylight/RSTAUI).  It contains those components for integration with `RSyntaxTextArea`'s searching API, as well as other components typically used in text editor applications.
 
-Using the `SearchEngine` class makes implementing Find & Replace in an `RSyntaxTextArea` extremely easy. Below is a simple example of how it can be used (*Note:* The example below is a little out of date, as it's from an older version of the library.  This should be updated):
+Using the `SearchEngine` class makes implementing Find & Replace in an `RSyntaxTextArea` extremely easy. Below is a simple example of how it can be used:
 
 ```java
 import java.awt.*;
@@ -31,7 +31,7 @@ import org.fife.ui.rsyntaxtextarea.*;
  * The toolbar isn't very user-friendly, but this is just to show you how to use
  * the API.<p>
  * 
- * This example uses RSyntaxTextArea 2.0.1.
+ * This example uses RSyntaxTextArea 2.5.6.
  */
 public class FindAndReplaceDemo extends JFrame implements ActionListener {
 
@@ -101,7 +101,7 @@ public class FindAndReplaceDemo extends JFrame implements ActionListener {
       context.setSearchForward(forward);
       context.setWholeWord(false);
 
-      boolean found = SearchEngine.find(textArea, context);
+      boolean found = SearchEngine.find(textArea, context).wasFound();
       if (!found) {
          JOptionPane.showMessageDialog(this, "Text not found");
       }
