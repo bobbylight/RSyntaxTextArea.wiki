@@ -294,7 +294,7 @@ RSTA provides two base classes, `AbstractJFlexTokenMaker` and `AbstractJFlexCTok
 
 Whereas your typical JFlex lexer is designed to return a single token with each call to `yylex()`, JFlex lexers for use in RSTA must be designed to return a linked list of Tokens (recall that RSTA scans for tokens one line at a time). _TODO: Expand this section_.
 
-This is best demonstrated by an example. Either take a look at one of the .flex files for built-in languages, or check out the simple example below. It colorizes numbers, strings, end-of-line comments and multi-line comments, and a few keywords (also available here):
+This is best demonstrated by an example. Either take a look at one of the .flex files for built-in languages, or check out the simple example below. It colorizes numbers, strings, end-of-line comments and multi-line comments, and a few keywords (also available here). Note that this example only works with `jflex-1.4.1` and under; it won't work on more recent versions because we are hacking the generated lexer code.
 
     import java.io.*;   
     import javax.swing.text.Segment;   
