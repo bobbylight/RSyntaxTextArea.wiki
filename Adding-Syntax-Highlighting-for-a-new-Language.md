@@ -417,7 +417,7 @@ This is best demonstrated by an example. Either take a look at one of the .flex 
              return yylex();   
           } catch (IOException ioe) {   
              ioe.printStackTrace();   
-             return new Token();   
+             return new TokenImpl();   
           }   
        
        }   
