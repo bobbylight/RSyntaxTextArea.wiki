@@ -137,7 +137,7 @@ public class SyntaxSchemeDemo extends JFrame implements ActionListener {
    private void changeStyleViaThemeXml() {
       try {
          Theme theme = Theme.load(getClass().getResourceAsStream(
-               "/org/fife/ui/rsyntaxtextarea/themes/eclipse_theme.xml"));
+               "/org/fife/ui/rsyntaxtextarea/themes/eclipse.xml"));
          theme.apply(textArea);
       } catch (IOException ioe) { // Never happens
          ioe.printStackTrace();
