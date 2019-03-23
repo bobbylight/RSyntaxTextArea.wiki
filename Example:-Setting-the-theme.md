@@ -1,6 +1,6 @@
 What if you don't like the colors RSyntaxTextArea uses to highlight code by default? What if the default font isn't to your liking? What if you're crazy and like to use proportional fonts while programming?
 
-Changing the color scheme or fonts used can be done either programmatically, or via loading an XML file conforming to the project's [theme DTD](https://github.com/bobbylight/RSyntaxTextArea/blob/master/src/main/resources/org/fife/ui/rsyntaxtextarea/themes/theme.dtd). While this example will cover both methods, he latter is of course preferred, because it separates styling logic from code, and gives your users an easy way to configure the code editor in your application.
+Changing the color scheme or fonts used can be done either programmatically, or via loading an XML file conforming to the project's [theme DTD](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/resources/org/fife/ui/rsyntaxtextarea/themes/theme.dtd). While this example will cover both methods, he latter is of course preferred, because it separates styling logic from code, and gives your users an easy way to configure the code editor in your application.
 
 Care must be taken when using the API to change the syntax scheme, because in the default scheme, keywords are bold and comments are italicized - in other words, these token types use a different `java.awt.Font` than the default. This means when changing the font, you'll have to make more than a single method call if you want to use a single font for all styles.
 
