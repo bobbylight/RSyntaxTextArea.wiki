@@ -7,6 +7,7 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
     * Implementing [find and replace](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Using-Find-and-Replace)
     * Setting [fonts and color scheme](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Setting-the-theme)
     * Configuring the [popup menu](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Configuring-the-popup-menu)
+    * Adding an ["Edit" menu](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Adding-an-Edit-menu-for-the-editor)
     * Using [code templates](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Code-Templates)
 * Developer Documentation
     * [Design Overview](https://github.com/bobbylight/RSyntaxTextArea/wiki/Design-Overview)
