@@ -12,7 +12,7 @@ import org.fife.ui.rsyntaxtextarea.*;
  * A simple example showing how to use RSyntaxTextArea to add Java syntax
  * highlighting to a Swing application.<p>
  * 
- * This example uses RSyntaxTextArea 2.5.6.
+ * This example uses RSyntaxTextArea 3.0.5.
  */
 public class TextEditorDemo extends JFrame {
 
@@ -28,7 +28,7 @@ public class TextEditorDemo extends JFrame {
 
       setContentPane(cp);
       setTitle("Text Editor Demo");
-      setDefaultCloseOperation(EXIT_ON_CLOSE);
+      setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
       pack();
       setLocationRelativeTo(null);
 
