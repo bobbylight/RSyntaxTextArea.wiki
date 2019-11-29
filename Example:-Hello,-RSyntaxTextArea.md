@@ -3,6 +3,7 @@
 RSyntaxTextArea is simply a subclass of JTextComponent, so it can be dropped into any Swing application with ease.
 
 ```java
+import java.awt.*;
 import javax.swing.*;
 import org.fife.ui.rtextarea.*;
 import org.fife.ui.rsyntaxtextarea.*;
