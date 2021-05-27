@@ -14,6 +14,7 @@ it lacks that are typically found in text components:
 * Undo and redo
 * Hard or soft (emulated with spaces) tabs
 * Macro support
+
 It does not know anything about syntax highlighting or features that are
 specific to code editors.  Its code can be found in the org.fife.ui.rtextarea
 package.
