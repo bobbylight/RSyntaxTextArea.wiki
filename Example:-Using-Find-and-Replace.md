@@ -6,13 +6,13 @@
 * Whole word
 * Mark all
 
-These actions are done with the `SearchEngine` class. This class contains self-explanatory methods for all your searching needs:
+These actions are done with the [`SearchEngine`](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/java/org/fife/ui/rtextarea/SearchEngine.java) class. This class contains self-explanatory methods for all your searching needs:
 
 * `find(RTextArea, SearchContext)` - Find the next/previous match with any of the above options.
 * `replace(RTextArea, SearchContext)` - Finds the next/previous match and replaces it with new text.
 * `replaceAll(RTextArea, SearchContext)` - Finds all matches and replaces them with the new text.
 
-Each of these methods takes two parameters: The `RSyntaxTextArea` instance to search in, and a `SearchContext` specifying what to search for, how to search for it, and whether to mark all occurrences when a match is found.
+Each of these methods takes two parameters: The `RSyntaxTextArea` instance to search in, and a [`SearchContext`](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/java/org/fife/ui/rtextarea/SearchContext.java) specifying what to search for, how to search for it, and whether to mark all occurrences when a match is found.
 
 *Note:* For Find and Replace dialogs or tool bars, consider using the [RSTAUI project](https://github.com/bobbylight/RSTAUI).  It contains those components for integration with `RSyntaxTextArea`'s searching API, as well as other components typically used in text editor applications.
 
