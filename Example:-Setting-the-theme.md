@@ -4,7 +4,7 @@ Changing the color scheme or fonts used can be done either programmatically, or 
 
 Care must be taken when using the API to change the syntax scheme, because in the default scheme, keywords are bold and comments are italicized - in other words, these token types use a different `java.awt.Font` than the default. This means when changing the font, you'll have to make more than a single method call if you want to use a single font for all styles.
 
-RSTA includes some default themes in the `org.fife.ui.rsyntaxtextarea.themes` package, or you can write your own.  The example below shows how you can programmatically load the themes baked into the library.
+RSTA includes some default themes in the `org.fife.ui.rsyntaxtextarea.themes` package (see [here](https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/resources/org/fife/ui/rsyntaxtextarea/themes)), or you can write your own.  The example below shows how you can programmatically load the themes baked into the library.
 
 ### Loading a Theme via XML
 
@@ -46,32 +46,34 @@ import org.fife.ui.rsyntaxtextarea.*;
  * RSyntaxTextArea. There are two methods to do this - via the Java API, and via
  * an XML file. The latter method is preferred since it's more modular, and
  * provides a way for your users to customize RSTA in your application.<p>
- * 
- * This example uses RSyntaxTextArea 2.0.1.
+ *
+ * This example uses RSyntaxTextArea 3.1.4.
  */
-public class SyntaxSchemeDemo extends JFrame implements ActionListener {
+public final class SyntaxSchemeDemo extends JFrame implements ActionListener {
 
    private static final long serialVersionUID = 1L;
 
    private RSyntaxTextArea textArea;
 
-   private static final String text = "public class ExampleSource {\n\n"
-         + "   // Check out the crazy modified styles!\n"
-         + "   public static void main(String[] args) {\n"
-         + "      System.out.println(\"Hello, world!\");\n" + "   }\n\n"
-         + "}\n";
+   private static final String TEXT = "public class ExampleSource {\n\n" +
+         "   // Check out the crazy modified styles!\n" +
+         "   public static void main(String[] args) {\n" +
+         "      System.out.println(\"Hello, world!\");\n" +
+	   	 "   }\n\n" +
+         "}\n";
 
-   public SyntaxSchemeDemo() {
+   private SyntaxSchemeDemo() {
 
       JPanel cp = new JPanel(new BorderLayout());
 
       textArea = new RSyntaxTextArea(20, 60);
       textArea.setSyntaxEditingStyle(SyntaxConstants.SYNTAX_STYLE_JAVA);
       textArea.setCodeFoldingEnabled(true);
+      textArea.setAntiAliasingEnabled(true);
       RTextScrollPane sp = new RTextScrollPane(textArea);
       cp.add(sp);
 
-      textArea.setText(text);
+      textArea.setText(TEXT);
 
       JMenuBar mb = new JMenuBar();
       JMenu menu = new JMenu("File");
@@ -91,7 +93,7 @@ public class SyntaxSchemeDemo extends JFrame implements ActionListener {
 
       setContentPane(cp);
       setTitle("Syntax Scheme Demo");
-      setDefaultCloseOperation(EXIT_ON_CLOSE);
+      setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
       pack();
       setLocationRelativeTo(null);
 
@@ -101,6 +103,7 @@ public class SyntaxSchemeDemo extends JFrame implements ActionListener {
     * Listens for the selection of a menu item and performs an action
     * accordingly.
     */
+   @Override
    public void actionPerformed(ActionEvent e) {
       String command = e.getActionCommand();
       if ("ChangeProgrammatically".equals(command)) {
@@ -146,11 +149,11 @@ public class SyntaxSchemeDemo extends JFrame implements ActionListener {
 
    /**
     * Set the font for all token types.
-    * 
+    *
     * @param textArea The text area to modify.
     * @param font The font to use.
     */
-   public static void setFont(RSyntaxTextArea textArea, Font font) {
+   private static void setFont(RSyntaxTextArea textArea, Font font) {
       if (font != null) {
          SyntaxScheme ss = textArea.getSyntaxScheme();
          ss = (SyntaxScheme) ss.clone();
@@ -166,11 +169,7 @@ public class SyntaxSchemeDemo extends JFrame implements ActionListener {
 
    public static void main(String[] args) {
       // Start all Swing applications on the EDT.
-      SwingUtilities.invokeLater(new Runnable() {
-         public void run() {
-            new SyntaxSchemeDemo().setVisible(true);
-         }
-      });
+      SwingUtilities.invokeLater(() -> new SyntaxSchemeDemo().setVisible(true));
    }
 
 }
