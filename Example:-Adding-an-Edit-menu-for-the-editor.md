@@ -10,7 +10,7 @@ The base class `RTextArea` has constants defined for all of the above standard a
 * `RTextArea.REDO_ACTION`
 * `RTextArea.SELECT_ALL_ACTION`
 
-These can be passed to the `getAction(int)` method to retrieve a `RecordableTextAction`, which is really just a Swing `Action` with macro support and a bunch of utility methods for the editing the basic `Action` properties.  You can then use these actions to create your `JMenuItem`s for your "Edit" menu.
+These can be passed to the `getAction(int)` method to retrieve a [`RecordableTextAction`](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/java/org/fife/ui/rtextarea/RecordableTextAction.java), which is really just a Swing `Action` with macro support and a bunch of utility methods for the editing the basic `Action` properties.  You can then use these actions to create your `JMenuItem`s for your "Edit" menu.
 
 Also note that the action names and mnemonics are already [localized into many languages](https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/resources/org/fife/ui/rtextarea).  If you see any errors, or want to contribute to the localization of `RSyntaxTextArea`, feel free to send me an email or simply open a pull request with the changes.
 
