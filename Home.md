@@ -16,4 +16,4 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
     * Adding a parser for syntax checking (squiggle-underlining errors)
     * Adding Code Completion
 * User Documentation
-    * [Keyboard Shortcut List]()
+    * [Keyboard Shortcut List](https://github.com/bobbylight/RSyntaxTextArea/wiki/Keyboard-Shortcut-List)
