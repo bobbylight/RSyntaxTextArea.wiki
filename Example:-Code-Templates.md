@@ -1,7 +1,7 @@
 A "code template" is a kind of macro for commonly-typed code. It associates a short identifier with a longer code snippet. When code templates are enabled and a short identifier is typed, followed by `Ctrl+Shift+Space`, it is replaced with the corresponding longer code snippet.
-Code templates are shared among all `RSyntaxTextAreas` in an application. Adding and removing of code templates is done through the installed `CodeTemplateManager`.
+Code templates are shared among all `RSyntaxTextAreas` in an application. Adding and removing of code templates is done through the installed [`CodeTemplateManager`](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/CodeTemplateManager.java).
 
-`RSyntaxTextArea` comes with a `StaticCodeTemplate` concrete implementation that inserts static text before and/or after the current caret position. You can also create and use your own custom `CodeTemplate` implementations.
+`RSyntaxTextArea` comes with a [`StaticCodeTemplate`](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/templates/StaticCodeTemplate.java) concrete implementation that inserts static text before and/or after the current caret position. You can also create and use your own custom [`CodeTemplate`](https://github.com/bobbylight/RSyntaxTextArea/blob/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/templates/CodeTemplate.java) implementations.
 
 Note that, for a more powerful version of this feature, consider using `TemplateCompletion`s from the [AutoComplete library](http://github.com/bobbylight/AutoComplete) (todo: write an example of that in that project).
 
