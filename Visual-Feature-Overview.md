@@ -1,6 +1,6 @@
 ### Visual Feature Guide
 
-This page provides an overview of many of the cool features and components RSTA provides.
+Because this is a rather large project, this page provides an overview of many of the cool features and components RSTA provides.  That way you don't have to trawl through the API to discover them all.
 
 *NOTE: This is a work in progress.*
 
