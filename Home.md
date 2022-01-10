@@ -2,6 +2,7 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
 
 #### Contents
 
+* [Visual Feature Overview](https://github.com/bobbylight/RSyntaxTextArea/wiki/Visual-Feature-Overview)
 * Examples
     * A simple [Hello World](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Hello,-RSyntaxTextArea) example
     * Implementing [find and replace](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Using-Find-and-Replace)
