@@ -14,7 +14,9 @@ _**Disclaimer:**_ This document was accurate as of the most recent release, 2.0.
 
 In RSyntaxTextArea, syntax highlighting for a language is done via an implementation of the [TokenMaker](http://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/TokenMaker.html) interface. It does not handle code folding, or any other feature, only syntax highlighting. It has several methods to implement, but the most important one is:
 
-    public Token getTokenList(Segment text, int initialTokenType, int startOffset)
+```java
+public Token getTokenList(Segment text, int initialTokenType, int startOffset)
+```
    
 Syntax highlighting is done on a per-line basis. When the user edits code on a single line, that line is re-parsed by the current TokenMaker. This is done by calling the `getTokenList()` method. This method is responsible for parsing a line of text and returning the "tokens" for a programming language for that line. The TokenMaker is given the following parameters:
 
