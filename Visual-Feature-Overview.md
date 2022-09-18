@@ -1,11 +1,9 @@
-# Visual Feature Guide
-
-Because this is a rather large project, this page provides an overview of many of the cool features and components RSTA provides.  That way you don't have to trawl through the API to discover them all.
+RSyntaxTextArea has a large amount of ways to customize both its appearance and functionality. Because this is a rather large project, this page provides a visual overview of many of the cool features RSTA provides.  That way you don't have to trawl through the API to discover them all.
 
 *NOTE: This is a work in progress.*
 
 ## Syntax Highlighting
-RSTA knows how to syntax highlight [48 programming languages](https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/modes) (and growing!), and is the main reason most folks use this library.
+RSTA knows how to syntax highlight [48 programming languages](https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/modes) (and growing!), and is the main reason most folks use this library. Further, if the language you want to render isn't supported, you can implement your own syntax highlighting engine.
 
 <p align="center">
 <kbd>
@@ -51,13 +49,16 @@ The fonts and colors used in the editor, as well as surrounding components (line
 </p>
 
 ## Bracket Matching
-RSTA will highlight the "matched bracket" if the caret is on a paired bracket.  This works for all languages where curly braces, square brackets, and/or parens are semantically significant.
+RSTA will highlight the "matched bracket" if the caret is on a paired bracket.  This works for all languages where curly braces, square brackets, and/or parens are semantically significant. This feature is enabled by default. See the `setBracketMatchingEnabled(boolean)` and setPaintMatchedBracketPair(boolean)` methods.
 
 <p align="center">
 <kbd>
 <img width="353" alt="image" src="https://user-images.githubusercontent.com/1631766/190922712-01e6d340-3dfa-4638-91bb-f3970a720f0d.png">
 </kbd>
 </p>
+
+## Matched Bracket Popup
+When the caret is on a closing bracket, and the paired opening bracket is off-screen, a tool tip will show the line containing the matched bracket to provide helpful context about the current code block. Call `setShowMatchedBracketPopup(false)` to disable this feature.
 
 ## Marking Occurrences of the current token
 You can mark all occurrences of the token at the caret position by calling `setMarkOccurrences(true)`.  This occurs after a slight delay to avoid possible performance reasons in large files, but is configurable via `setMarkOccurrencesDelay(int)`.  Note the types of tokens that RSTA will mark occurrences of depends on the programming language being rendered, e.g. typically variable names and identifiers will use this feature.
@@ -87,7 +88,7 @@ XML, MXML, and BBCode will all automatically insert the closing markup tag when 
 Note this feature can also be enabled in `HTMLTokenMaker`, but is disabled by default as many HTML tags are self-closing, and this feature isn't smart enough to know when that is the case.
 
 ## Bookmarking Lines
-This is a feature commonly found in IDE's.  Press `Ctrl + F2` (`Cmd + F2 on Macs) to toggle whether a specific line in an open file has a bookmark, then use `F2`/`Shift + F2` to automatically skip to the next or prior bookmark.  Note if you want to use this feature, you need to manually enable it, and also supply your own icon (to ensure it looks good with the overall theme of your application):
+This is a feature commonly found in IDE's.  Press `Ctrl + F2` (`Cmd + F2` on Macs) to toggle whether a specific line in an open file has a bookmark, then use `F2`/`Shift + F2` to automatically skip to the next or prior bookmark.  Note if you want to use this feature, you need to manually enable it, and also supply your own icon (to ensure it looks good with the overall theme of your application):
 
 ```java
 RSyntaxTextArea textArea = new RSyntaxTextArea(...);
@@ -126,3 +127,14 @@ Both spaces and tabs can be rendered in the editor, as well as the end-of-line c
 
 ## Code Templates
 Code templates allow you to define shortcuts for commonly-typed code, for exmaple, `psvm` for `public static void main` in Java.  For more information on this feature, see [Example: Code Templates](https://github.com/bobbylight/RSyntaxTextArea/wiki/Example:-Code-Templates).  Also note that, if you need more flexibility, the sister [AutoComplete library](https://github.com/bobbylight/AutoComplete) provides a much more powerful means of code completion.
+
+## Margin Line
+If you want a visual indicator to avoid writing lines longer than say 120 characters, you can call `setMarginLineEnabled(true)` to draw a line at that offset. This line is colored as part of the selected Theme, and can also be chaanged programmatically. See `setMarginLineColor(Color)` and `setMarginLinePosition(int)`.
+
+## Tab Lines
+RSyntaxTextArea can render tab offsets to show how many levels lines of code are indented. See `setPaintTabLines(boolean)` and `setTabLineColor(Color)`. Like all other properties, the color of these lines are handled by the installed Theme by default.
+
+## Active Line Range Rendering
+Some languages, particularly those that use curly braces to denote code blocks, can have special rendering in the Gutter to indicate the scope/code block the caret is currently in.
+
+## 
