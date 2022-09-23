@@ -36,7 +36,8 @@ Below is a list of the current set of keyboard shortcuts on Windows:
 | Insert | Toggle Mode | Toggles between insert and overwrite mode |
 | Ctrl + D | Delete Line | Deletes the current or selected lines |
 | Ctrl + J | Join Line | Concatenates the current line with the next line |
-| Ctrl + Enter | **Complete Word** | Completes the current word (US-ASCII) based on prior words in the editor with that prefix.  Repeatable for earlier words | Ctrl + Z | Undo | Undoes the last action performed |
+| Ctrl + Enter | **Complete Word** | Completes the current word based on prior words in the editor with that prefix.  Repeatable for earlier words
+| Ctrl + Z | Undo | Undoes the last action performed |
 | Ctrl + Y | Redo | Redoes the last action performed |
 | F2 | **Next Bookmark** | Goes to the next bookmarked line |
 | Shift + F2 | **Prior Bookmark** | Goes to the prior bookmarked line |
@@ -81,7 +82,8 @@ On Mac the shortcuts are mostly the same, but using `Cmd` instead of `Ctrl`.  So
 | Insert | Toggle Mode | Toggles between insert and overwrite mode |
 | Cmd + D | Delete Line | Deletes the current or selected lines |
 | Cmd + J | Join Line | Concatenates the current line with the next line |
-| Cmd + Enter | **Complete Word** | Completes the current word (US-ASCII) based on prior words in the editor with that prefix.  Repeatable for earlier words | Cmd + Z | Undo | Undoes the last action performed |
+| Cmd + Enter | **Complete Word** | Completes the current word based on prior words in the editor with that prefix.  Repeatable for earlier words
+| Cmd + Z | Undo | Undoes the last action performed |
 | Cmd + Y | Redo | Redoes the last action performed |
 | F2 | **Next Bookmark** | Goes to the next bookmarked line |
 | Shift + F2 | **Prior Bookmark** | Goes to the prior bookmarked line |
