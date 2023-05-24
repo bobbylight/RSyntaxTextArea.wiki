@@ -20,6 +20,8 @@ FoldParserManager.get().addFoldParserMapping("text/foo", new CurlyFoldParser());
 
 After doing this, any instance of `RSyntaxTextArea` configured to syntax highlight `Foo` will also provide code folding (assuming code folding is enabled, of course).
 
+There are also built-in fold parsers for HTML, JSON, Latex, Lisp, Python, XML, and YAML. To learn more, check the Javadoc for the [`folding`](https://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/folding/package-summary.html) package.
+
 ### Creating a Custom Fold Parser
 
 If your language has a unique syntax, you may need to create a custom `FoldParser` implementation for it.  The difficulty of doing this is in proportion to how complex your language's syntax is (actually, how difficult it is to identify "foldable regions" of code).
