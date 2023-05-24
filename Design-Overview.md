@@ -64,7 +64,7 @@ of the standard TokenMakers are also built using
 maintenance.  However, one is not precluded from creating a TokenMaker for a
 new language "by hand."  For a discussion of adding syntax highlighting
 support for a new language, see
-[Adding Custom Synax Highlighting](CustomSyntaxHighlighting.html).
+[Adding Custom Synax Highlighting](../Adding-Syntax-Highlighting-for-a-new-Language).
 
 ### Code Folding
 
