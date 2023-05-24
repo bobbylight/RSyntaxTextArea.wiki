@@ -14,7 +14,7 @@ This Wiki will hopefully soon be full of stuff to help you get the most out of R
     * [Design Overview](https://github.com/bobbylight/RSyntaxTextArea/wiki/Design-Overview)
     * [Adding Syntax Highlighting for a new Language](https://github.com/bobbylight/RSyntaxTextArea/wiki/Adding-Syntax-Highlighting-for-a-new-Language)
     * [Adding Code Folding for a new Language](https://github.com/bobbylight/RSyntaxTextArea/wiki/Adding-Code-Folding-for-a-new-Language)
-    * Adding a parser for syntax checking (squiggle-underlining errors)
+    * [Adding a parser for syntax checking](../Example:-Adding-a-parser-for-syntax-checking) (squiggle-underlining errors)
     * Adding Code Completion
 * User Documentation
     * [Keyboard Shortcut List](https://github.com/bobbylight/RSyntaxTextArea/wiki/Keyboard-Shortcut-List)
