@@ -176,7 +176,7 @@ Code templates allow you to define shortcuts for commonly-typed code, for exmapl
 [saveTemplates()](https://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/RSyntaxTextArea.html#saveTemplates())*</sup>
 
 ## Margin Line
-If you want a visual indicator to avoid writing lines longer than say 120 characters, you can call `setMarginLineEnabled(true)` to draw a line at that offset. This line is colored as part of the selected Theme, and can also be chaanged programmatically.
+If you want a visual indicator to avoid writing lines longer than say 120 characters, you can call `setMarginLineEnabled(true)` to draw a line at that offset. This line is colored as part of the selected Theme, and can also be changed programmatically.
 <br><sup>
 *Related API:
 [setMarginLineEnabled(boolean)](https://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/RSyntaxTextArea.html#setMarginLineEnabled(boolean)),
