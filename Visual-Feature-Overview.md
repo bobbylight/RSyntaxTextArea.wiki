@@ -15,7 +15,7 @@ RSyntaxTextArea has a large amount of ways to customize both its appearance and 
 ## Syntax Highlighting & Languages
 
 ### Syntax Highlighting
-RSTA knows how to syntax highlight [48 programming languages](https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/modes) (and growing!), and is the main reason most folks use this library. Further, if the language you want to render isn't supported, you can implement your own syntax highlighting engine.
+RSTA knows how to syntax highlight [50 programming languages](https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/modes) (and growing!), and is the main reason most folks use this library. Further, if the language you want to render isn't supported, you can implement your own syntax highlighting engine.
 <br><sup>
 *Related API: [setSyntaxEditingStyle(String)](https://javadoc.fifesoft.com/rsyntaxtextarea/org/fife/ui/rsyntaxtextarea/RSyntaxTextArea.html#setSyntaxEditingStyle(java.lang.String))*</sup>
 
